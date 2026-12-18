@@ -4,10 +4,10 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant A |ANDRIATAHINA Yotifahasoavana Ilo Fitia Michael | ETU005052 |michaelandria |
+| Étudiant B |FETRA FIANKINANA Ericka | ETU004986 |Fetra Fiankinana |
 
-Adresse du dépôt public : 
+Adresse du dépôt public : https://github.com/michaelandria/cantine-s3-ANDRIATAHINA-FETRA-FIANKINANA.git
 
 ---
 
@@ -80,7 +80,6 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 ## Nos décisions
 
-(Écrivez ici les choix du binôme : où se trouve chaque règle, pourquoi, les difficultés.)
 
 ---
 
@@ -88,12 +87,15 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 ### Niveau 1
 
-1. 
-2. 
-3. 
+1. Parce que les controles du navigateur peuvent etre contournes. Il faut donc verifier les donnees cote serveur avec PHP.
+2. Grace a la condition SQL WHERE statut = 'confirmee'. Sans elle, les reservations annulees seraient comptees et pourraient bloquer inutilement de nouvelles reservations.
+3.Pour afficher une seule erreur claire et faciliter les tests. Exemple : si le nom est vide (R1) et la date incorrecte (R2), seul le message R1 s'affiche, car elle est verifiee en premier. 
 
 ### Niveau 2
 
-1. 
-2. 
-3. 
+1. Parce que les nombres a virgule peuvent donner des erreurs de calcul. Par exemple, en PHP, 0.1 + 0.2 == 0.3 retourne false. En utilisant des entiers, les calculs d'argent sont plus precis.
+2. Pour garder l'historique des reservations. Si on supprime la ligne, on perd le nom du client et les informations sur le montant et le remboursement.
+3. Pour pouvoir tester avec une date precise sans dependre de la date reelle du serveur. Cela permet aussi de refaire les memes tests et d'obtenir toujours les memes resultats.
+
+
+
